@@ -1,111 +1,4023 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE tmx SYSTEM "tmx11.dtd">
-<tmx version="1.1">
-  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="4.1.2_2_10088M" segtype="sentence" srclang="EN"/>
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE tmx SYSTEM "tmx14.dtd">
+<tmx version="1.4">
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.2.0_0_17e808552" segtype="sentence" srclang="en"/>
   <body>
 <!-- Default translations -->
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>#</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111659Z" creationid="stpa" creationdate="20261107T111659Z">
+        <seg>#</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;About...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163853Z" creationid="stpa" creationdate="20261102T195018Z">
+        <seg>Pri l&amp;a programo...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Add</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Bone</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Add...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Aldono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Apply</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105515Z" creationid="stpa" creationdate="20261101T105515Z">
+        <seg>&amp;Apliku</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Automatically fetch translations</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130758Z" creationid="stpa" creationdate="20261107T130758Z">
+        <seg>&amp;Aŭtomate alvenigi tradukaĵojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Browse...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Foliumu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>&amp;Cancel</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095302Z" creationid="Kos Ivantsov" creationdate="20170906T095302Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095302Z" creationid="Kos Ivantsov" creationdate="20170906T095302Z">
         <seg>&amp;Nuligi</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
         <seg>&amp;Close</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095308Z" creationid="Kos Ivantsov" creationdate="20170906T095308Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095308Z" creationid="Kos Ivantsov" creationdate="20170906T095308Z">
         <seg>&amp;Fermi</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>&amp;Cycle</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T225504Z" creationid="stpa" creationdate="20261101T225504Z">
+        <seg>&amp;Cikli</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Edit</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Redakto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Edit...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Redakto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Editor...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163824Z" creationid="stpa" creationdate="20261222T163824Z">
+        <seg>R&amp;edaktilo…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Exact search</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ekzakta serĉo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Files</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Serĉu en dosieroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>&amp;Filter</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095317Z" creationid="Kos Ivantsov" creationdate="20170906T095317Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095317Z" creationid="Kos Ivantsov" creationdate="20170906T095317Z">
         <seg>&amp;Filtrilo</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>&amp;Finish</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T225431Z" creationid="stpa" creationdate="20261101T225431Z">
+        <seg>&amp;Fini</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Glossaries</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163916Z" creationid="stpa" creationdate="20261222T163916Z">
+        <seg>&amp;Glosaroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Help</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Helpo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Insert</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Insertu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Insert Match or Selection</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164704Z">
+        <seg>Enmet&amp;i kongruaĵon aŭ elekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Keyword search</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Serĉu laŭ ŝlosilvortoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;License</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Permesilo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Machine Translation</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164058Z" creationid="stpa" creationdate="20261222T164058Z">
+        <seg>&amp;Maŝina tradukado</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Never</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163113Z" creationid="stpa" creationdate="20261222T163113Z">
+        <seg>&amp;Neniam</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;New...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Kreu novan projekton...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Next Segment</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Sekva segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;None</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T032721Z" creationid="stpa" creationdate="20261102T032721Z">
+        <seg>&amp;Nenio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>&amp;OK</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095256Z" creationid="Kos Ivantsov" creationdate="20170906T095256Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095256Z" creationid="Kos Ivantsov" creationdate="20170906T095256Z">
         <seg>&amp;BONE</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>&amp;Open...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Malfermu projekton...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Options</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163922Z" creationid="stpa" creationdate="20261222T163922Z">
+        <seg>&amp;Opcioj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Previous Segment</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Antaŭa segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Pri la programo...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Pri la programo...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Project</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Projekto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Quit</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Eliru</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Redo</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Refaru</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Remove</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Forigu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>&amp;Replace</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095403Z" creationid="Kos Ivantsov" creationdate="20170906T095403Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095403Z" creationid="Kos Ivantsov" creationdate="20170906T095403Z">
         <seg>&amp;Anstataŭigi</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>&amp;Save</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Konservu tradukmemoron</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>&amp;Search</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095429Z" creationid="Kos Ivantsov" creationdate="20170906T095429Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095429Z" creationid="Kos Ivantsov" creationdate="20170906T095429Z">
         <seg>&amp;Serĉi</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
-        <seg>Filter:</seg>
+      <tuv xml:lang="en">
+        <seg>&amp;Search...</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095459Z" creationid="Kos Ivantsov" creationdate="20170906T095459Z">
+      <tuv xml:lang="eo">
+        <seg>Pri&amp;serĉu projekton...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Segment Number...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165056Z" creationid="stpa" creationdate="20261222T165056Z">
+        <seg>&amp;Segmentnombro…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Statistics</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163941Z" creationid="stpa" creationdate="20261222T163941Z">
+        <seg>&amp;Statistioj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Title Case</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164303Z" creationid="stpa" creationdate="20261222T164227Z">
+        <seg>&amp;Titol' Uskle</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Tools</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Iloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;UPPER CASE</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164148Z" creationid="stpa" creationdate="20261222T164148Z">
+        <seg>MAJ&amp;USKLE</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;Undo</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Malfaru</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;User Manual...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Uzula manlibro...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&amp;lower case</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164202Z" creationid="stpa" creationdate="20261222T164202Z">
+        <seg>minusk&amp;le</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>(close tag)</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>(fina etikedo)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>(comment tag)</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>(komentoetikedo)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>(empty tag)</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>(malplena etikedo)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>(removed)</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110741Z" creationid="stpa" creationdate="20261101T110741Z">
+        <seg>(forigita)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>,</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221033Z" creationid="stpa" creationdate="20261221T221033Z">
+        <seg>,</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>--/--</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165538Z" creationid="stpa" creationdate="20261222T165538Z">
+        <seg>--/--</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>1 conflict</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162456Z" creationid="stpa" creationdate="20261222T162456Z">
+        <seg>1 konflikto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>1 segment</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162437Z" creationid="stpa" creationdate="20261222T162437Z">
+        <seg>1 segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&lt;auto&gt;</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&lt;aŭte&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>&lt;br&gt;</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131035Z" creationid="stpa" creationdate="20261107T131035Z">
+        <seg>&lt;br&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Abort...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165252Z" creationid="stpa" creationdate="20261220T165252Z">
+        <seg>Ĉesigi…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>About OmegaT</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Pri OmegaT</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Active segment source</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162049Z" creationid="stpa" creationdate="20261222T162049Z">
+        <seg>Aktiva segmento fonto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Active segment source text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162055Z" creationid="stpa" creationdate="20261222T162055Z">
+        <seg>Aktiva segmento fonto teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Active segment target</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162105Z" creationid="stpa" creationdate="20261222T162105Z">
+        <seg>Aktiva segmento celo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Active segment target text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162114Z" creationid="stpa" creationdate="20261222T162114Z">
+        <seg>Aktiva segmento celo teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Add</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220713Z" creationid="stpa" creationdate="20261221T220713Z">
+        <seg>Aldoni</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Add Pattern</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Aldonu filtrilon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Add Script</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170056Z" creationid="stpa" creationdate="20261220T170056Z">
+        <seg>Aldoni skripton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>All</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221147Z" creationid="stpa" creationdate="20261221T221147Z">
+        <seg>Ĉio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Alternating background</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111648Z" creationid="stpa" creationdate="20261219T111648Z">
+        <seg>Alternanta fono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>An error occurred</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170141Z" creationid="stpa" creationdate="20261220T170141Z">
+        <seg>Eraro okazis</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Appearance</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130627Z" creationid="stpa" creationdate="20261107T130627Z">
+        <seg>Apereco</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Arrays must not be null</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Aroj ne devas esti NUL</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Attribute:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165832Z" creationid="stpa" creationdate="20261220T165832Z">
+        <seg>Atributo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Author</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130101Z" creationid="stpa" creationdate="20261107T130101Z">
+        <seg>Aŭtoro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>B&amp;rowse...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fol&amp;iumu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Background</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111603Z" creationid="stpa" creationdate="20261219T111603Z">
+        <seg>Fono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Bad folder name {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111023Z" creationid="stpa" creationdate="20261219T111023Z">
+        <seg>Malbona dosierujonomo {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Bad regular expression!</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111331Z" creationid="stpa" creationdate="20261101T111331Z">
+        <seg>Malbona regulara esprimo!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Bartender yells loud:\nYour page cannot be found, boy\nBuy another drink</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Kelnero diris mallaŭte:&lt;p&gt;La paĝon oni ne trovis&lt;p&gt;Trinku plu.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Bidirectional control characters</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160748Z" creationid="stpa" creationdate="20261222T160748Z">
+        <seg>Ambaŭdirekta stirsigno</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Both</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130515Z" creationid="stpa" creationdate="20261107T130515Z">
+        <seg>Ambaŭ</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Bro&amp;wse...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fo&amp;liumu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Browse&amp;...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>F&amp;oliumu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Bundled</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222434Z" creationid="stpa" creationdate="20261221T222434Z">
+        <seg>Faske</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Cancel</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170156Z" creationid="stpa" creationdate="20261220T170156Z">
+        <seg>Nuligu</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Cannot access glossary folder!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Maleblas atingi dosierujon kun glosardosiero!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Cannot create folder for translated files:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Maleblas krei tradukaĵdosierujon:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Cannot reset the filter to default patterns.\n\n\</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Maleblas reeniĝi al defaŭlta filtrilo.\n\nEstiĝis escepto: \n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Category</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130049Z" creationid="stpa" creationdate="20261107T130049Z">
+        <seg>Kategorio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Change date</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T224533Z" creationid="stpa" creationdate="20261101T224533Z">
+        <seg>Dato de ŝanĝo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Check &amp;Issues...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194157Z" creationid="stpa" creationdate="20261102T033551Z">
+        <seg>Kontrolu &amp;problemojn...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Check Now</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130019Z" creationid="stpa" creationdate="20261107T130019Z">
+        <seg>Kontroli nun</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Check the permissions of {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111543Z" creationid="stpa" creationdate="20261107T111543Z">
+        <seg>Kontroli la permesojn de {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Close the search window.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111403Z" creationid="stpa" creationdate="20261219T111403Z">
+        <seg>Fermi la serĉofenestron.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Colour</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160149Z" creationid="stpa" creationdate="20261222T160149Z">
+        <seg>Koloro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Column index must be equal to 1</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Kolumnindekso devas esti 1</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Comma</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T155005Z" creationid="stpa" creationdate="20261107T155005Z">
+        <seg>Komo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Command</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222113Z" creationid="stpa" creationdate="20261221T222113Z">
+        <seg>Komando</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Command:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222218Z" creationid="stpa" creationdate="20261221T222218Z">
+        <seg>Komando:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Commands</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222215Z" creationid="stpa" creationdate="20261221T222215Z">
+        <seg>Komandoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Comment</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220927Z" creationid="stpa" creationdate="20261221T220927Z">
+        <seg>Komento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Comment:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162523Z" creationid="stpa" creationdate="20261222T162523Z">
+        <seg>Komento:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Comments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194924Z" creationid="stpa" creationdate="20261102T194924Z">
+        <seg>Komentoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Config file not found: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170531Z" creationid="stpa" creationdate="20261220T170531Z">
+        <seg>Agorda dosiero ne trovita: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Confused by false start of comment tag!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>En senelirejo pro malĝusta komenco de komentoetikedo!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Context menu priority:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222037Z" creationid="stpa" creationdate="20261221T222037Z">
+        <seg>Kunteksta menuo prioritato:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Convert Old Team Project</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165329Z" creationid="stpa" creationdate="20261220T165329Z">
+        <seg>Konverti malnovan teaman projekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Copy</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170234Z" creationid="stpa" creationdate="20261220T170234Z">
+        <seg>Kopii</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Copy error to clipboard</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220037Z" creationid="stpa" creationdate="20261221T220037Z">
+        <seg>Kopii eraron al tondejo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Copyright © 2000-2022 Keith Godfrey, Maxym Mykhalchuk and others</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Copyright © 2002-2005 Keith Godfrey et al</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Create &amp;Glossary Entry...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164752Z" creationid="stpa" creationdate="20261222T164752Z">
+        <seg>Krei &amp;glosareron…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Create &amp;Translated Files</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Kreu &amp;tradukaĵojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Create Glossary Entry</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162728Z" creationid="stpa" creationdate="20261222T162728Z">
+        <seg>Krei glosareron</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Create Project Folder</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Kreu novan projekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Created at, ISO 8601</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130455Z" creationid="stpa" creationdate="20261107T130455Z">
+        <seg>Kreita je, ISO 8601</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Created by</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130423Z" creationid="stpa" creationdate="20261107T130423Z">
+        <seg>Kreita de</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Creating translated files: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Kreo de tradukaĵoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Creation Date</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T155110Z" creationid="stpa" creationdate="20261107T155110Z">
+        <seg>Dato de kreo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Creation date</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T224315Z" creationid="stpa" creationdate="20261101T224315Z">
+        <seg>Dato de kreo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Customize the processed source filename patterns, the translated file names and their respective encodings.\n\</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ĉi tie oni redaktas filtrilojn por dosiertransformado. Ĉiu filtrilo devas havi propran dosiernoman ŝablonon kaj povas subteni diversajn signarojn de fontaĵdosieroj kaj tradukaĵdosieroj kaj ŝablonon de tradukaĵdosiernomoj.\nAtentu, ke ne ĉiu filtriloj permesas elekti signaron.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Cut</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170217Z" creationid="stpa" creationdate="20261220T170217Z">
+        <seg>Eltondi</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Dark theme:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111259Z" creationid="stpa" creationdate="20261107T111259Z">
+        <seg>Malluma etoso:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Dashes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111133Z" creationid="stpa" creationdate="20261101T111133Z">
+        <seg>Strekoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Default</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221245Z" creationid="stpa" creationdate="20261221T221245Z">
+        <seg>Defaŭlta</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Delimiter</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222125Z" creationid="stpa" creationdate="20261221T222125Z">
+        <seg>Limigilo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Delimiter:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130342Z" creationid="stpa" creationdate="20261107T130342Z">
+        <seg>Limigilo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Description</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220943Z" creationid="stpa" creationdate="20261221T220943Z">
+        <seg>Priskribo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Detecting...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165155Z" creationid="stpa" creationdate="20261220T165155Z">
+        <seg>Detektante…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Dictionaries</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194949Z" creationid="stpa" creationdate="20261102T194949Z">
+        <seg>Vortaroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Dictionary</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221349Z" creationid="stpa" creationdate="20261221T221349Z">
+        <seg>Vortaro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Displa&amp;y Whitespace</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194457Z" creationid="stpa" creationdate="20261102T031157Z">
+        <seg>Montri &amp;blankspacojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Display &amp;Bidi Control Characters</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194723Z" creationid="stpa" creationdate="20261102T031417Z">
+        <seg>Montri dudirektajn kontrolsignojn (&amp;Bidi)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Display &amp;Non-Breakable Spaces</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194646Z" creationid="stpa" creationdate="20261102T031125Z">
+        <seg>Montri &amp;nerompeblajn spacojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Display &amp;Source Segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194538Z" creationid="stpa" creationdate="20261102T030602Z">
+        <seg>Montri &amp;fontajn segmentojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Do you really want to quit?</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165629Z" creationid="stpa" creationdate="20261222T165629Z">
+        <seg>Ĉu vi vere volas ĉesi?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Do you really want to remove pattern {0}?</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Konfirmu forigon de dosierfilitrilo {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Do you want to continue?</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111252Z" creationid="stpa" creationdate="20261101T111252Z">
+        <seg>Ĉu vi volas daŭrigi?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Duplicate</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164416Z" creationid="stpa" creationdate="20261220T164416Z">
+        <seg>Multobligo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>ERROR: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>ERARO</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Edit</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111520Z" creationid="stpa" creationdate="20261219T111520Z">
+        <seg>Redakti</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Edit Filter Patterns</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Redaktu dosierfiltrilon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Edit Pattern</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Redaktu filtrilon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Editor</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T025118Z" creationid="stpa" creationdate="20261102T025118Z">
+        <seg>Redaktilo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Editor - LOADING NOW...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162623Z" creationid="stpa" creationdate="20261222T162623Z">
+        <seg>Redaktilo - ŜARGANTA…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Editor - {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162555Z" creationid="stpa" creationdate="20261222T162555Z">
+        <seg>Redaktilo - {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Emptiness of soul\nForever aching blackness\nYour help page not found</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Vakuo en animo&lt;p&gt;Ĉiam hurlanta mallumo&lt;p&gt;Paĝo ne trovita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Enabled</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Aktiva</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Encoding</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222103Z" creationid="stpa" creationdate="20261221T222103Z">
+        <seg>Signaro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Encoding:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222230Z" creationid="stpa" creationdate="20261221T222230Z">
+        <seg>Signaro:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Encountered illegal \\u sequence</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Trovita malĝusta vico de \\u</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Encountered illegal \u sequence</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T104740Z" creationid="stpa" creationdate="20261101T104740Z">
+        <seg>Trovita malĝusta vico de \\u</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>End of stream encountered without finding close block!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Trovita datumstriofino sen fina bloko!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Enter a language code in xx-YY, xxx-YY, xx_YY or xxx_YY format, \</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>La lingvokodo devas esti xx-YY- aŭ xx_YY-forma, kie xx estas la lingvo kodo kaj YY estas la landokodo (ne nepra).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Ephemeral page\nI am the Blue Screen of Death\nNo one hears your screams</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Efemera paĝo de&lt;p&gt;Blua ekrano de morto&lt;p&gt;Viajn kriojn neniu aŭdas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Error</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eraro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Error creating project!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eraro dum projektokreo!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Error saving project file!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eraro dum savo de projektodosiero!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Error searching folder tree!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eraro dum serĉo en dosierujarbo!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Error: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220730Z" creationid="stpa" creationdate="20261221T220730Z">
+        <seg>Eraro: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Escape</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130548Z" creationid="stpa" creationdate="20261107T130548Z">
+        <seg>Eskapi</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Escaped binary char contains malformed data ({0})!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Deksesuma speciala simbolo enhavas malĝustan datumon (&amp;#x{0};)!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Escaped character never terminated!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Malkompleta eskapsigno!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Escaped decimal char contains malformed data ({0})!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Dekuma speciala simbolo enhavas malĝustan datumon (&amp;#{0};)!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Exciting help page\nGossamer threads hold you back\n404 not found</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ĉi tiu paĝo&lt;p&gt;Verŝajne necesas&lt;p&gt;Sed ĝi ne troviĝis</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Exclude orphan segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T105136Z" creationid="stpa" creationdate="20261219T105136Z">
+        <seg>Ekskluzivi orfajn segmentojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Executing command: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170611Z" creationid="stpa" creationdate="20261220T170611Z">
+        <seg>Plenumante komandon: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Extracted comments:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165925Z" creationid="stpa" creationdate="20261220T165925Z">
+        <seg>Eltiritaj komentoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Failed to copy files</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220348Z" creationid="stpa" creationdate="20261221T220348Z">
+        <seg>Fiaskis kopii dosierojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Failed to create project!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fiaskis krei projekton!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Failed to create the translated files.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fiaskis kompili projektodosierojn!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Failed to load the specified project.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fiaskis ŝargi indikitan projekton!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Failed to load translation memory: {0}\nSome attributes have invalid values. Use a TMX validator to find and fix them.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fiaskis ŝargi tradukmemoron por projekto!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>File</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T180755Z" creationid="stpa" creationdate="20261101T180755Z">
+        <seg>Dosiero</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>File &amp;format</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Dosierformato</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>File format</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Dosierformato</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>File {0} does not exist!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Dosiero '{0}' ne ekzistas!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Filename</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Dosiernomo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Filename variables:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T103257Z">
+        <seg>Dosiernomaj &amp;variabloj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Filter</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220700Z" creationid="stpa" creationdate="20261221T220700Z">
         <seg>Filtrilo</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>Filter Settings</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Redaktu dosierfiltrilojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Filter:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095459Z" creationid="Kos Ivantsov" creationdate="20170906T095459Z">
+        <seg>Filtrilo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Finished</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261108T215303Z" creationid="stpa" creationdate="20261108T215303Z">
+        <seg>Finita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Floating '?' character not tied to '&gt;'!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Simbolo «?» ne kunligita kun «&gt;»</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Font</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Tiparo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Format:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163438Z" creationid="stpa" creationdate="20261222T163438Z">
+        <seg>Formato:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Found in:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170342Z" creationid="stpa" creationdate="20261220T170342Z">
+        <seg>Trovita en:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Full table</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261108T215046Z" creationid="stpa" creationdate="20261108T215046Z">
+        <seg>Plena tabelo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Function</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130250Z" creationid="stpa" creationdate="20261107T130250Z">
+        <seg>Funkcio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Fuzzy Matches</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T025748Z" creationid="stpa" creationdate="20261102T025748Z">
+        <seg>Malprecizaj Kongruoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>General</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221200Z" creationid="stpa" creationdate="20261221T221200Z">
+        <seg>Ĝenerala</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Global File &amp;Filters...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Dosier&amp;filtriloj...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Global File Filters</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Dosierfiltriloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Global Segmentation Rules</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163034Z" creationid="stpa" creationdate="20261222T163034Z">
+        <seg>Ĉieaj segmentadoreguloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Glossaries</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T030108Z" creationid="stpa" creationdate="20261102T025754Z">
+        <seg>Glosaroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Glossaries folder:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Glosardosierujo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Glossary</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T180815Z" creationid="stpa" creationdate="20261101T180815Z">
+        <seg>Glosaro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Glossary Files Folder</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elekto de glosardosierujo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Glossary entries</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261108T215129Z" creationid="stpa" creationdate="20261108T215129Z">
+        <seg>Glosareroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Glossary matches</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T154259Z" creationid="stpa" creationdate="20261222T154259Z">
+        <seg>Glosara kongruo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>HTML and XHTML</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261213T073715Z" creationid="stpa" creationdate="20261213T073715Z">
+        <seg>HTML kaj XHTML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>HTML file too big!</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163126Z" creationid="stpa" creationdate="20261222T163126Z">
+        <seg>HTML dosiero tro granda!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>HTML, XHTML, ODF and Infix segmentation</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261129T073728Z" creationid="stpa" creationdate="20261129T073728Z">
+        <seg>HTML, XHTML, ODF kaj Infix segmentado</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Has note</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105925Z" creationid="stpa" creationdate="20261101T105925Z">
+        <seg>Havas noton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Help you are seeking\nFrom your path it is fleeing\nIts winter has come</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Vi serĉas helpon&lt;p&gt;Sed nokto forprenis&lt;p&gt;La paĝon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Highlight &amp;Auto-Populated Segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194843Z" creationid="stpa" creationdate="20261102T031642Z">
+        <seg>Elstarigi &amp;aŭtomate plenigatajn segmentojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Highlight Repeated Se&amp;gments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194604Z" creationid="stpa" creationdate="20261102T030746Z">
+        <seg>Elstarigi ripetitajn se&amp;gmentojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Highlight Segments &amp;with Notes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194619Z" creationid="stpa" creationdate="20261102T030925Z">
+        <seg>Elstarigi segmentojn kun &amp;notoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>History</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105835Z" creationid="stpa" creationdate="20261101T105835Z">
+        <seg>Historio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Hyperlinks</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160139Z" creationid="stpa" creationdate="20261222T160139Z">
+        <seg>Hiperligiloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>I Understand; Do It Anyway</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131003Z" creationid="stpa" creationdate="20261107T131003Z">
+        <seg>Mi komprenas; Faru malgraŭ tiel</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>I&amp;nsert Source</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164547Z" creationid="stpa" creationdate="20261222T164438Z">
+        <seg>E%nmeti fonton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>IOException encountered:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eneligoeraro estiĝis:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>In editor</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221442Z" creationid="stpa" creationdate="20261221T221442Z">
+        <seg>En redaktilo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>In notes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111049Z" creationid="stpa" creationdate="20261101T111049Z">
+        <seg>En notoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>In properties</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111115Z" creationid="stpa" creationdate="20261101T111115Z">
+        <seg>En atributoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Initializing</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165900Z" creationid="stpa" creationdate="20261220T165900Z">
+        <seg>Pravalorizante</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Insert Mode</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165522Z" creationid="stpa" creationdate="20261222T165522Z">
+        <seg>Disŝoviga reĝimo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Installed</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130025Z" creationid="stpa" creationdate="20261107T130025Z">
+        <seg>Instalita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Invalid HTML file</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163150Z" creationid="stpa" creationdate="20261222T163150Z">
+        <seg>Nevalida HTML dosiero</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Invalid link: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111452Z" creationid="stpa" creationdate="20261107T111452Z">
+        <seg>Malĝusta ligilo: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Invalid translated file language!\n</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Enigita celolingvo malĝustas!\n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Invisibles</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111129Z" creationid="stpa" creationdate="20261101T111129Z">
+        <seg>Nevidebloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Item</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160157Z" creationid="stpa" creationdate="20261222T160157Z">
+        <seg>Ero</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Item:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160210Z" creationid="stpa" creationdate="20261222T160210Z">
+        <seg>Ero:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Java Resource Bundles</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ĝavaj risurcaroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Key:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162701Z" creationid="stpa" creationdate="20261222T162701Z">
+        <seg>Klavo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Key=Value Text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163349Z" creationid="stpa" creationdate="20261222T163349Z">
+        <seg>Klavo=Valoro teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Language</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222537Z" creationid="stpa" creationdate="20261221T222537Z">
+        <seg>Lingvo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Language checker</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162021Z" creationid="stpa" creationdate="20261222T162021Z">
+        <seg>Lingva kontrolilo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Language name</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261129T074502Z" creationid="stpa" creationdate="20261129T074502Z">
+        <seg>Lingvonomo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Last changes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163224Z" creationid="stpa" creationdate="20261222T163224Z">
+        <seg>Lastaj ŝanĝoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Latest</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222740Z" creationid="stpa" creationdate="20261221T222740Z">
+        <seg>Plej malfrua</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Light theme:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111242Z" creationid="stpa" creationdate="20261107T111242Z">
+        <seg>Luma etoso:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Loading Project</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165508Z" creationid="stpa" creationdate="20261220T165508Z">
+        <seg>Ŝargante projekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Loading glossary {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ŝargo de glosaro...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Loading project...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ŝargo de projekto...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Loading: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ŝargo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Local File Filters</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105317Z" creationid="stpa" creationdate="20261101T105317Z">
+        <seg>Lokaj dosierfiltriloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Local Segmentation Rules</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163052Z" creationid="stpa" creationdate="20261222T163052Z">
+        <seg>Lokaj segmentadoreguloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Local Tag &amp;Definitions...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110842Z" creationid="stpa" creationdate="20261101T110842Z">
+        <seg>Lokaj ŝablono&amp;difinoj…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Local Tag Definitions</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110831Z" creationid="stpa" creationdate="20261101T110831Z">
+        <seg>Lokaj ŝablonodifinoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Local and team differences in {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164802Z" creationid="stpa" creationdate="20261220T164802Z">
+        <seg>Distingoj inter loka kaj teama en {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Location</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ujo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Machine Translation</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130720Z" creationid="stpa" creationdate="20261107T130720Z">
+        <seg>Maŝina tradukado</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Machine Translations</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194904Z" creationid="stpa" creationdate="20261102T194904Z">
+        <seg>Maŝinaj tradukaĵoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Main Menu</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110156Z" creationid="stpa" creationdate="20261101T110156Z">
+        <seg>Ĉefa menuo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Mark &amp;Language Checker Issues</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194319Z" creationid="stpa" creationdate="20261102T032353Z">
+        <seg>Marki &amp;lingvokontrolilajn problemojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Master Password</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221104Z" creationid="stpa" creationdate="20261221T221104Z">
+        <seg>Ĉefa pasvorto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Maximum number of finds has been reached ({0})</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Atingita maksimuma kvanto de trovitaj frazoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Menu</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130229Z" creationid="stpa" creationdate="20261107T130229Z">
+        <seg>Menuo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Merge</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162355Z" creationid="stpa" creationdate="20261222T162355Z">
+        <seg>Kunfandi</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Merged segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222839Z" creationid="stpa" creationdate="20261221T222839Z">
+        <seg>Kunfanditaj segmentoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Mine</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162246Z" creationid="stpa" creationdate="20261222T162246Z">
+        <seg>Mian</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Minutes:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164516Z" creationid="stpa" creationdate="20261220T164516Z">
+        <seg>Minutoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Missing</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164354Z" creationid="stpa" creationdate="20261220T164354Z">
+        <seg>Mankanta</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>More</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163535Z" creationid="stpa" creationdate="20261222T163535Z">
+        <seg>Pli</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Mourning and sorrow\n404 not with us now\nLost to paradise</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tutmonda angoro&lt;p&gt;Paĝo forpasis&lt;p&gt;En edenon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Multiple Translations</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194919Z" creationid="stpa" creationdate="20261102T194919Z">
+        <seg>Multoblaj tradukaĵoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Name</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130043Z" creationid="stpa" creationdate="20261107T130043Z">
+        <seg>Nomo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Name:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222135Z" creationid="stpa" creationdate="20261221T222135Z">
+        <seg>Nomo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Name: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130502Z" creationid="stpa" creationdate="20261107T130502Z">
+        <seg>Nomo: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Never</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111927Z" creationid="stpa" creationdate="20261107T111927Z">
+        <seg>Neniam</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>New</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130138Z" creationid="stpa" creationdate="20261107T130138Z">
+        <seg>Nova</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Next &amp;Translated Segment</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164923Z" creationid="stpa" creationdate="20261222T164923Z">
+        <seg>Sekva &amp;tradukita segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Next &amp;Untranslated Segment</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164939Z">
+        <seg>Sekva netrad&amp;ukita segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Next N&amp;ote</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165003Z" creationid="stpa" creationdate="20261222T165003Z">
+        <seg>Sekva n&amp;oto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>No active spell checker engine found</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162950Z" creationid="stpa" creationdate="20261222T162950Z">
+        <seg>Neniu aktiva literumada kontrolilo modulo trovita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>No matches returned by search.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Serĉo ne redonis iun kongruaĵon.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>No-break space</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164451Z" creationid="stpa" creationdate="20261220T164451Z">
+        <seg>Nerompebla spaceto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Non-breakable spaces</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160647Z" creationid="stpa" creationdate="20261222T160647Z">
+        <seg>Nerompebla blankspaco</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>None</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221418Z" creationid="stpa" creationdate="20261221T221418Z">
+        <seg>Nenio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Not a valid XML file!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Malnorma XML-dosiero!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Not set</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222341Z" creationid="stpa" creationdate="20261221T222341Z">
+        <seg>Ne agordita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Note</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220828Z" creationid="stpa" creationdate="20261221T220828Z">
+        <seg>Noto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Notes &amp; comments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105737Z" creationid="stpa" creationdate="20261101T105737Z">
+        <seg>Notoj &amp; komentoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Now</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111041Z" creationid="stpa" creationdate="20261101T111041Z">
+        <seg>Nun</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Numbers:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110616Z" creationid="stpa" creationdate="20261101T110616Z">
+        <seg>Nombroj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>O&amp;ptions...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105344Z" creationid="stpa" creationdate="20261101T105344Z">
+        <seg>O&amp;pcioj…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>OmegaT</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095233Z" creationid="Kos Ivantsov" creationdate="20170906T095233Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095233Z" creationid="Kos Ivantsov" creationdate="20170906T095233Z">
         <seg>OmegaT</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>OmegaT Project Files</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Projektodosieroj de OmegaT</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>OmegaT Project Folder</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>OmegaT-projektodosierujo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>OmegaT has detected a 3.6-style team project.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165423Z" creationid="stpa" creationdate="20261220T165423Z">
+        <seg>OmegaT detektis 3.6-stilan teamoprojekton.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>OmegaT license</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Permesilo de OmegaT</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>OmegaT {0} is now available.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222652Z" creationid="stpa" creationdate="20261221T222652Z">
+        <seg>OmegaT {0} nun disponeblas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Open Project</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Malfermu projekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Options</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221002Z" creationid="stpa" creationdate="20261221T221002Z">
+        <seg>Opcioj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Orphan segment</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fortempiĝinta linio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Overwrite Mode</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165437Z" creationid="stpa" creationdate="20261222T165437Z">
+        <seg>Anstataŭiga reĝimo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>PO</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163439Z" creationid="stpa" creationdate="20261222T163439Z">
+        <seg>PO</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>PO Filter Options</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163528Z" creationid="stpa" creationdate="20261222T163528Z">
+        <seg>PO filtrilopcioj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Page slips through fingers\nPulse pounding hard and frantic\nVanishing like mist</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Paĝo glitis&lt;p&gt;Tra fingroj&lt;p&gt;Dissolviĝis kiel nebulo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Pane Actions and Settings</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T033259Z" creationid="stpa" creationdate="20261102T033259Z">
+        <seg>Agadoj kaj Agordoj de la Panelo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Paste</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170256Z" creationid="stpa" creationdate="20261220T170256Z">
+        <seg>Alglui</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Path</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110054Z" creationid="stpa" creationdate="20261101T110054Z">
+        <seg>Vojo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Path:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162628Z" creationid="stpa" creationdate="20261222T162628Z">
+        <seg>Vojo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Pre&amp;vious Note</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165023Z" creationid="stpa" creationdate="20261222T165023Z">
+        <seg>A&amp;ntaŭa noto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Preferences</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130817Z" creationid="stpa" creationdate="20261107T130817Z">
+        <seg>Agordoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Preferences - {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130823Z" creationid="stpa" creationdate="20261107T130823Z">
+        <seg>Agordoj - {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Preferences system save operation failed!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Konservo de agordoj fiaskis! \n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Preferences...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110122Z" creationid="stpa" creationdate="20261101T110122Z">
+        <seg>Agordoj...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Pro&amp;ject</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111227Z" creationid="stpa" creationdate="20261101T111227Z">
+        <seg>Pro&amp;jekto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Project Properties</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Kreu novan projekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Project files:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110227Z" creationid="stpa" creationdate="20261101T110227Z">
+        <seg>Projekt'dosieroj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Project saved</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165310Z" creationid="stpa" creationdate="20261222T165310Z">
+        <seg>Projekt' konservita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Provided URL is invalid.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220213Z" creationid="stpa" creationdate="20261221T220213Z">
+        <seg>Provizita URL ne validas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Provider</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221231Z" creationid="stpa" creationdate="20261221T221231Z">
+        <seg>Provizanto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Quotes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111150Z" creationid="stpa" creationdate="20261101T111150Z">
+        <seg>Citiloj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>R&amp;eplace with Match or Selection</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Anstataŭigu per kongruaĵo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Rather than beep\nOr a rude error message\nThese words: 'Page not found'</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ne pepo,&lt;p&gt;Ne kruda erarmesaĝo&lt;p&gt;Nur vortoj: «Paĝo ne trovita»</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>Re&amp;move Filter</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095351Z" creationid="Kos Ivantsov" creationdate="20170906T095351Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095351Z" creationid="Kos Ivantsov" creationdate="20170906T095351Z">
         <seg>Fori&amp;gi filtrilon</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>Re&amp;place with Source</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164452Z" creationid="stpa" creationdate="20261222T164452Z">
+        <seg>Anstataŭi &amp;per fonto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Recursi&amp;ve search</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Rekursie</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>References:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165910Z" creationid="stpa" creationdate="20261220T165910Z">
+        <seg>Referencoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Reload the project now?</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111422Z" creationid="stpa" creationdate="20261107T111422Z">
+        <seg>Reŝargi la projekton nun?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Reload the project?</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165135Z" creationid="stpa" creationdate="20261222T165135Z">
+        <seg>Reŝargi la projekton?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Remove</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220726Z" creationid="stpa" creationdate="20261221T220726Z">
+        <seg>Forigi</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Remove Script</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170111Z" creationid="stpa" creationdate="20261220T170111Z">
+        <seg>Forigi skripton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Remove pattern</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Forigu filtrilon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Repeated segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160841Z" creationid="stpa" creationdate="20261222T160841Z">
+        <seg>Ripetita segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Repeated segments background</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160908Z" creationid="stpa" creationdate="20261222T160908Z">
+        <seg>Ripetita segmento fono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Repeated segments: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165209Z" creationid="stpa" creationdate="20261222T165209Z">
+        <seg>Ripetitaj segmentoj: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Repetitions &amp; tags</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105814Z" creationid="stpa" creationdate="20261101T105814Z">
+        <seg>Ripetoj &amp; ŝablonoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Replace</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220737Z" creationid="stpa" creationdate="20261221T220737Z">
+        <seg>Anstataŭigi</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>ResX</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163233Z" creationid="stpa" creationdate="20261222T163233Z">
+        <seg>ResX</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Restore De&amp;faults</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Defaŭltaĵoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>S&amp;witch Case to</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T164404Z" creationid="stpa" creationdate="20261222T164404Z">
+        <seg>Ŝalti usklecon &amp;al</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Sample Output</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222304Z" creationid="stpa" creationdate="20261221T222304Z">
+        <seg>Specimeno</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Sample Text</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ekzempla teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Save Current Set...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170016Z" creationid="stpa" creationdate="20261220T170016Z">
+        <seg>Konservi nunan aron…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Save Script</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170124Z" creationid="stpa" creationdate="20261220T170124Z">
+        <seg>Konservi skripton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Saving and Output</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164551Z" creationid="stpa" creationdate="20261220T164551Z">
+        <seg>Konservi kaj eligo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Saving and Output Options</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164641Z" creationid="stpa" creationdate="20261220T164641Z">
+        <seg>Opcioj pri konservi kaj eligo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Saving project...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165254Z" creationid="stpa" creationdate="20261222T165254Z">
+        <seg>Konservante projekton…</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Scope:\n\</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ekzakta serĉo ebligas trovi indikitan serĉatan en la kuranta projekto kaj en iu dosierujo aŭ dosierujarbo.  Ekzakta serĉo subtenas ĵokerojn «*» kaj «?». La ĵokero «*» responas al neniu aŭ kelkaj simboloj (serĉo de «kur*», ekzemple, redonos «kuri», «kuras», kaj «kuranta»). La ĵokero «?» respondas strikte al unu simbolo («kur?» redonos «kuri» kaj «kuru», ekzemple, sed ne «kuras» aŭ «kuranta»). Ĉi tiu operacio serĉas en fontaĵo kaj en tradukaĵo.\n\nSerĉo laŭ ŝlosilvortoj trarigardas fontodosierojn kaj redonas ĉiujn segmetojn, kiuj enhavas ĉiujn ŝlosilvortojn en iu ajn ordo.\n\nPlia informo troviĝas en dokumentaro.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Script normalization</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T112104Z" creationid="stpa" creationdate="20261107T112104Z">
+        <seg>Skriba normaligo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Scripting</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170211Z" creationid="stpa" creationdate="20261220T170211Z">
+        <seg>Skriptado</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220745Z" creationid="stpa" creationdate="20261221T220745Z">
+        <seg>Serĉo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search ({0})</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130905Z" creationid="stpa" creationdate="20261107T130905Z">
+        <seg>Serĉi {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search Window Options</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111432Z" creationid="stpa" creationdate="20261219T111432Z">
+        <seg>Serĉofenestraj opcioj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search for:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Serĉu:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search in</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111207Z" creationid="stpa" creationdate="20261101T111207Z">
+        <seg>Serĉi en</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search thread died unexpectedly!</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261219T111150Z" creationid="stpa" creationdate="20261219T111150Z">
+        <seg>Serĉofadeno ekmortis neatendite!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search thread died unexpectedly! Close the search window.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Serĉofadeno neatendite mortis! Bonvolu fermi serĉofenestron.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Search...</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110138Z" creationid="stpa" creationdate="20261101T110138Z">
+        <seg>&amp;Serĉi...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Seconds:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164500Z" creationid="stpa" creationdate="20261220T164500Z">
+        <seg>Sekundoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segment</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T220931Z" creationid="stpa" creationdate="20261221T220931Z">
+        <seg>Segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segment marker background</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T163910Z" creationid="stpa" creationdate="20261220T163910Z">
+        <seg>Segmento marko fono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segment marker text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162139Z" creationid="stpa" creationdate="20261222T162139Z">
+        <seg>Segmento marko teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segment {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T165143Z" creationid="stpa" creationdate="20261222T165143Z">
+        <seg>Segmento {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segmentation method: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170502Z" creationid="stpa" creationdate="20261220T170502Z">
+        <seg>Metodo de segmentado: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segments</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Segmentokvanto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segments with notes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160941Z" creationid="stpa" creationdate="20261108T215154Z">
+        <seg>Segmento kun noto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segments with notes text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160951Z" creationid="stpa" creationdate="20261108T215236Z">
+        <seg>Segmento kun noto teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Segments:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T155032Z" creationid="stpa" creationdate="20261107T155032Z">
+        <seg>Segmentoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Fol&amp;der</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elektu dosierujon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Match #&amp;1</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elektu malstriktan konruaĵon #&amp;1</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Match #&amp;2</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elektu malstriktan konruaĵon #&amp;2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Match #&amp;3</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elektu malstriktan konruaĵon #&amp;3</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Match #&amp;4</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elektu malstriktan konruaĵon #&amp;4</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Match #&amp;5</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elektu malstriktan konruaĵon #&amp;5</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select Project</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110246Z" creationid="stpa" creationdate="20261101T110246Z">
+        <seg>Elekti projekton</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select a filter and click on Edit... or Options... to customize it. Uncheck the box to disable it.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Vidu aŭ redaktu dosiertransformadajn filtrilojn. Por havi plurajn filtrilojn por specifa tipo, elektu la tipon el la listo kaj redaktu ĝin.\nĈiu dosierfiltrilo havas tradukaĵdosiernoman ŝablonon kaj povas subteni malsamajn signarojn de fontaĵaj kaj tradukaĵaj dosieroj kaj tradukaĵdosiernoman ŝablonon.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Select all</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130210Z" creationid="stpa" creationdate="20261107T130210Z">
+        <seg>Elekti ĉion</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Selected</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130041Z" creationid="stpa" creationdate="20261107T130041Z">
+        <seg>Selektita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Server (original)</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162317Z" creationid="stpa" creationdate="20261222T162317Z">
+        <seg>Servilo (elorigine)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Server (updated)</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162339Z" creationid="stpa" creationdate="20261222T162339Z">
+        <seg>Servilo (ĝisdatigite)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Set</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222336Z" creationid="stpa" creationdate="20261221T222336Z">
+        <seg>Agordita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Sets</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170028Z" creationid="stpa" creationdate="20261220T170028Z">
+        <seg>Aroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Share with the team</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165003Z" creationid="stpa" creationdate="20261220T165003Z">
+        <seg>Disdoni al la teamo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Size</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Grando</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Skip</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131021Z" creationid="stpa" creationdate="20261107T131021Z">
+        <seg>Pretersalti</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>So&amp;urce Files...</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Proje&amp;ktodosieroj...</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source Files</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130807Z" creationid="stpa" creationdate="20261107T130807Z">
+        <seg>Fontodosieroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source Files ({0})</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Projektodosieroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source Files Folder</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elekto de fontaĵdosierujo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source Text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261108T214248Z" creationid="stpa" creationdate="20261108T214248Z">
+        <seg>Fonta teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source file</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110035Z" creationid="stpa" creationdate="20261101T110035Z">
+        <seg>Fontodosiero</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source file encoding</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fontaĵdosiera signaro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source file encoding:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Fontaĵdosiernoma signaro:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source file loading complete</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ŝargo de fontodosieroj kompletigita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source filename pattern</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fontaĵdosiernoma ŝablono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source filename pattern:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T102822Z">
+        <seg>Fontaĵdosiernoma ŝablono:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source files</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T125935Z" creationid="stpa" creationdate="20261107T125935Z">
+        <seg>Fontodosieroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source files folder:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fontaĵdosierujo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source files language:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Fontolingvo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source language: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T180855Z" creationid="stpa" creationdate="20261101T180855Z">
+        <seg>Fonta lingvo: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162153Z" creationid="stpa" creationdate="20261220T164023Z">
+        <seg>Fonta segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source segments text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162201Z" creationid="stpa" creationdate="20261222T162201Z">
+        <seg>Fonta segmento teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105701Z" creationid="stpa" creationdate="20261101T105701Z">
+        <seg>Fonta teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Source/translation length (characters)</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T174327Z" creationid="stpa" creationdate="20261222T174327Z">
+        <seg>Fonto/traduko </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Spaces</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110752Z" creationid="stpa" creationdate="20261101T110752Z">
+        <seg>Spacetoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Spelled out</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T112000Z" creationid="stpa" creationdate="20261107T112000Z">
+        <seg>Literumante</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Spelling</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221123Z" creationid="stpa" creationdate="20261221T221123Z">
+        <seg>Literumado</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Standard</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222717Z" creationid="stpa" creationdate="20261221T222717Z">
+        <seg>Norma</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Start a new segment on:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261213T073240Z" creationid="stpa" creationdate="20261213T073240Z">
+        <seg>Komencu novan segmenton je:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Summary</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T221422Z" creationid="stpa" creationdate="20261221T221422Z">
+        <seg>Resumo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>TMX Level 1</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110432Z" creationid="stpa" creationdate="20261101T110432Z">
+        <seg>TMX nivelo 1</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>TMX Level 2</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110451Z" creationid="stpa" creationdate="20261101T110451Z">
+        <seg>TMX nivelo 2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Tab</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164434Z" creationid="stpa" creationdate="20261220T164434Z">
+        <seg>Tabo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Target</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222041Z" creationid="stpa" creationdate="20261221T222041Z">
+        <seg>Celo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Target segment status</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163425Z" creationid="stpa" creationdate="20261222T163425Z">
+        <seg>Celsegmento stato</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Target:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222220Z" creationid="stpa" creationdate="20261221T222220Z">
+        <seg>Celo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Terminology</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T154311Z" creationid="stpa" creationdate="20261222T154311Z">
+        <seg>Terminologio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Test</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110621Z" creationid="stpa" creationdate="20261101T110621Z">
+        <seg>Testo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Text</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tekstodosieroj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Text A:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110627Z" creationid="stpa" creationdate="20261101T110627Z">
+        <seg>Teksto A:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Text B:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110636Z" creationid="stpa" creationdate="20261101T110636Z">
+        <seg>Teksto B:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Text Search</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tekstoserĉo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Text files segmentation</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261129T073650Z" creationid="stpa" creationdate="20261129T073650Z">
+        <seg>Segmentado de tekstsegmentoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Texts compare as different.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110728Z" creationid="stpa" creationdate="20261101T110728Z">
+        <seg>Tekstoj komparas kiel malsame.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Texts compare as equal.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110716Z" creationid="stpa" creationdate="20261101T110716Z">
+        <seg>Tekstoj komparas kiel same.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The glossary files folder does not exist!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Glosardosierujo ne ekzistas!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The help page you seek\nLies beyond our perception\nBut others await</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>La paĝo, kiun vi serĉas,&lt;p&gt;Malestas&lt;p&gt;Sed ĉeestas multaj aliaj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The source file language entered is invalid!\n</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Enigita fontolingvo malĝustas!\n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The source files folder does not exist!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fontaĵdosierujo ne ekzistas!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The team version is now active.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164923Z" creationid="stpa" creationdate="20261220T164923Z">
+        <seg>La teama versio nun estas aktiva.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The translated files folder does not exist!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukaĵdosierujo ne ekzistas!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The translation memory files folder does not exist!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukmemora dosierujo ne ekzistas!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>The writable glossary file folder does not exist!</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T111035Z" creationid="stpa" creationdate="20261101T111035Z">
+        <seg>Skribebla glosardosierujo ne ekzistas!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>These three are certain:\nDeath, taxes, and page not found\nYou, victim of one</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Neeviteblas tri aĵoj:&lt;p&gt;Morto, impostoj kaj «paĝo ne trovita».&lt;p&gt;Divenu, kio okazis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>This is the way text will look when displayed.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tiel teksto aspektos surekrane.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105228Z" creationid="stpa" creationdate="20261101T105133Z">
+        <seg>Tiu ĉi programo estas disdonita kun la espero, ke ĝi utilos, tamen SEN IU AJN GARANTIO; sen eĉ la implicita garantio de KOMERCEBLECO aŭ TAŭGECO POR APARTA CELO.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>This project</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T170335Z" creationid="stpa" creationdate="20261220T170335Z">
+        <seg>Ĉi tiu projekto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated Files Folder</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elekto de tradukaĵdosierujo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated file encoding</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukaĵdosiera signaro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated file encoding:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Tradukaĵdosiernoma signaro:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated filename pattern</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukaĵdosiernoma ŝablono</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated files created</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukaĵoj kreitaj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated files folder:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukaĵdosierujo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated files language:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>&amp;Celolingvo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translated segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160930Z" creationid="stpa" creationdate="20261222T160930Z">
+        <seg>Tradukita segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translation</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105725Z" creationid="stpa" creationdate="20261101T105725Z">
+        <seg>Traduko</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translation Memory Files Folder</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Elekto de tradukmemora dosierujo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translation memories folder:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Tradukmemora dosierujo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translation memories to export:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110547Z" creationid="stpa" creationdate="20261101T110547Z">
+        <seg>Tradukmemoroj eksportendaj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translation:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162529Z" creationid="stpa" creationdate="20261222T162529Z">
+        <seg>Traduko:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Translator comments:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165955Z" creationid="stpa" creationdate="20261220T165955Z">
+        <seg>Tradukistokomentoj:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>URL</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110249Z" creationid="stpa" creationdate="20261101T110249Z">
+        <seg>URL</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>URL Error</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110325Z" creationid="stpa" creationdate="20261101T110325Z">
+        <seg>URL eraro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>URL:</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130254Z" creationid="stpa" creationdate="20261107T130254Z">
+        <seg>URL:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>URLs</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130413Z" creationid="stpa" creationdate="20261107T130413Z">
+        <seg>URL-oj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unable to build new TMX file!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Fiaskis krei novan TMX-dosieron!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unable to initialize reading of XML file!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Maleblas komenci legon de XML-dosiero!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unable to parse filters configuration file</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eraro dum sintaksoanalizo de dosiero de filtrilagordoj:\n:\n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unable to read project file!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Maleblas legi projektodosieron! \n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unable to read segmentation rules from {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261129T074422Z" creationid="stpa" creationdate="20261129T074422Z">
+        <seg>Ne eblas legi segmentadoregulojn el {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unable to save filters configuration file</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Eraro dum savo de filtrilagoroj:\n:\n</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unexpected char {0} ({1})!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Neatendita simbolo '{0}' ({1})!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Uninstalled</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222505Z" creationid="stpa" creationdate="20261221T222505Z">
+        <seg>Malinstalita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unknown</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130118Z" creationid="stpa" creationdate="20261107T130118Z">
+        <seg>Nekonate</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unsupported XML version {0}!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Nesubtenata XML-versio {0}!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Unsupported project file version ({0})!</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Nesubtenata versio de projektodosiero ({0})!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Untranslated segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T161009Z" creationid="stpa" creationdate="20261222T161009Z">
+        <seg>Netradukita segmento</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Untranslated segments text</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162002Z" creationid="stpa" creationdate="20261222T162002Z">
+        <seg>Netradukita segmento teksto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Update available</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222449Z" creationid="stpa" creationdate="20261221T222449Z">
+        <seg>Ĝisdatigo disponebla</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Updates</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T154211Z" creationid="stpa" creationdate="20261222T154211Z">
+        <seg>Ĝisdatigoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Use &amp;TAB to advance</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Uzu &amp;taboklavon por antaŭeniri</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Use Aggressive &amp;Font Fallback</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261102T194240Z" creationid="stpa" creationdate="20261102T032407Z">
+        <seg>Uzi agreseman &amp;fonto-anstataŭigon</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Use local &amp;tag definitions</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T110907Z" creationid="stpa" creationdate="20261101T110907Z">
+        <seg>Uzi lokajn ŝablonodifinojn</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Use the local version this time</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165128Z" creationid="stpa" creationdate="20261220T165128Z">
+        <seg>Uzi lokan version nur nunfoje</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Use the team version</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T165034Z" creationid="stpa" creationdate="20261220T165034Z">
+        <seg>Uzi version de teamo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Version</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130053Z" creationid="stpa" creationdate="20261107T130053Z">
+        <seg>Versio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Version: {0}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T180832Z" creationid="stpa" creationdate="20261101T180832Z">
+        <seg>Versio: {0}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>View</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162800Z" creationid="stpa" creationdate="20261222T162800Z">
+        <seg>Vido</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Warning</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Averto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>What do you want to do with the local version?</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164937Z" creationid="stpa" creationdate="20261220T164937Z">
+        <seg>Kion vi volas fari kun la loka versio?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Whitespaces</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T160655Z" creationid="stpa" creationdate="20261222T160600Z">
+        <seg>Blankspaco</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Whole project</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T155021Z" creationid="stpa" creationdate="20261107T155021Z">
+        <seg>Tuta projekto</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Wind catches lily\nScatt\'ring petals to the wind:\nYour page is not found</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Vento hurlis kaj&lt;p&gt; Taŭzis lilion:&lt;p&gt;Via paĝo ne troviĝis</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Window</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130236Z" creationid="stpa" creationdate="20261107T130236Z">
+        <seg>Fenestro</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>XHTML</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261213T073632Z" creationid="stpa" creationdate="20261213T073632Z">
+        <seg>XHTML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>YAML</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T163225Z" creationid="stpa" creationdate="20261222T163225Z">
+        <seg>YAML</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Yes</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131838Z" creationid="stpa" creationdate="20261107T131838Z">
+        <seg>Jes</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>You currently have {1}.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261221T222626Z" creationid="stpa" creationdate="20261221T222626Z">
+        <seg>Vi aktuale havas {1}.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Your version</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T154956Z" creationid="stpa" creationdate="20261107T154956Z">
+        <seg>Via versio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>[fuzzy]</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162837Z" creationid="stpa" creationdate="20261222T162837Z">
+        <seg>[svaga]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>\</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Ĉi tiu programo estas libera; oni rajtas disvastigi kaj/aŭ modifi ĝin laŭ la GNU a\npublika permesilo, publikigita per la Free Software Foundation, la versio 2 de la\npermesilo aŭ ia sekva (laŭ via elekto).\n\nĈi-tiu programo estas disvastigata espere, ke ĝi estos utila, sed SEN IU GARANTIO;\neĉ subkomprenata garantio de VENDEBLECO aŭ UZEBLECO POR IU DETERMINITA\nCELO.\n\n\</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>\nTag name:</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>\nEtikednomo:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>loaded {0} attributes.</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>ŝargita</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>no</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131337Z" creationid="stpa" creationdate="20261107T131337Z">
+        <seg>ne</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>only in the local version</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164647Z" creationid="stpa" creationdate="20261220T164647Z">
+        <seg>nur en la loka versio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>only in the team version</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261220T164706Z" creationid="stpa" creationdate="20261220T164706Z">
+        <seg>nur en la teama versio</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>segment 0000</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>segmento 0000</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} ({1})</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T111647Z" creationid="stpa" creationdate="20261107T111647Z">
+        <seg>{0} ({1})</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} / {1}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105552Z" creationid="stpa" creationdate="20261101T105552Z">
+        <seg>{0} / {1}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} conflicts</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162446Z" creationid="stpa" creationdate="20261222T162446Z">
+        <seg>{0} konfliktoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} segments</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261222T162427Z" creationid="stpa" creationdate="20261222T162427Z">
+        <seg>{0} segmentoj</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} version {1} ({2})</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Versio de {0} {1} ({2})</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} version {1}, update {2} ({3})</seg>
+      </tuv>
+      <tuv xml:lang="eo">
+        <seg>Versio de {0}  {1}, update {2} ({3})</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0} x{1}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131046Z" creationid="stpa" creationdate="20261107T131046Z">
+        <seg>{0} x{1}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>{0} {1}</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095241Z" creationid="Kos Ivantsov" creationdate="20170906T095241Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095241Z" creationid="Kos Ivantsov" creationdate="20170906T095241Z">
         <seg>{0} {1}</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
         <seg>{0} {1}_{2}</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095243Z" creationid="Kos Ivantsov" creationdate="20170906T095243Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095243Z" creationid="Kos Ivantsov" creationdate="20170906T095243Z">
         <seg>{0} {1}_{2}</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
         <seg>{0}-{1}_{2}_{3}</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095240Z" creationid="Kos Ivantsov" creationdate="20170906T095240Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095240Z" creationid="Kos Ivantsov" creationdate="20170906T095240Z">
         <seg>{0}-{1}_{2}_{3}</seg>
       </tuv>
     </tu>
     <tu>
-      <tuv lang="EN">
+      <tuv xml:lang="en">
+        <seg>{0}.</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131031Z" creationid="stpa" creationdate="20261107T131031Z">
+        <seg>{0}.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0}/{1}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130212Z" creationid="stpa" creationdate="20261107T130212Z">
+        <seg>{0}/{1}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{0}_{1}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261101T105444Z" creationid="stpa" creationdate="20261101T105444Z">
+        <seg>{0}_{1}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>{0}_{1}_{2}</seg>
       </tuv>
-      <tuv lang="EO" changeid="Kos Ivantsov" changedate="20170906T095238Z" creationid="Kos Ivantsov" creationdate="20170906T095238Z">
+      <tuv xml:lang="eo" changeid="Kos Ivantsov" changedate="20170906T095238Z" creationid="Kos Ivantsov" creationdate="20170906T095238Z">
         <seg>{0}_{1}_{2}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{1}</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T130217Z" creationid="stpa" creationdate="20261107T130217Z">
+        <seg>{1}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>{1}: &lt;b&gt;{2}&lt;/b&gt;</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131033Z" creationid="stpa" creationdate="20261107T131033Z">
+        <seg>{1}: &lt;b&gt;{2}&lt;/b&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>“{0}”</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131040Z" creationid="stpa" creationdate="20261107T131040Z">
+        <seg>“{0}”</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>“{0}” ({1})</seg>
+      </tuv>
+      <tuv xml:lang="eo" changeid="stpa" changedate="20261107T131041Z" creationid="stpa" creationdate="20261107T131041Z">
+        <seg>“{0}” ({1})</seg>
       </tuv>
     </tu>
 <!-- Alternative translations -->
