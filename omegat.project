@@ -10,8 +10,8 @@
       <repository type="git" url="https://github.com/OmegaT-L10N/doc_src.git">
         <mapping local="source/" repository=""/>
       </repository>
-      <repository type="http" url="https://github.com/omegat-org/omegat/raw/master/">
-        <mapping local="source/Bundle.properties" repository="src/org/omegat/Bundle.properties"/>
+      <repository type="http" url="https://dev.azure.com/omegat-org/OmegaT/_apis/git/repositories/omegat/items?api-version=7.1&amp;path=">
+        <mapping local="source/Bundle.properties" repository="src/main/resources/org/omegat/Bundle.properties"/>
         <mapping local="source/aligner/Bundle.properties" repository="aligner/src/main/resources/org/omegat/gui/align/Bundle.properties"/>
         <mapping local="source/machinetranslators/apertium/Bundle.properties" repository="machinetranslators/apertium/src/main/resources/org/omegat/machinetranslators/apertium/Bundle.properties"/>
         <mapping local="source/machinetranslators/belazar/Bundle.properties" repository="machinetranslators/belazar/src/main/resources/org/omegat/machinetranslators/belazar/Bundle.properties"/>
@@ -33,9 +33,11 @@
         <mapping local="source/scripts/nbsp.properties" repository="scripts/properties/nbsp.properties"/>
         <mapping local="source/scripts/tagwipe.properties" repository="scripts/properties/tagwipe.properties"/>
       </repository>
-      <repository type="http" url="https://raw.githubusercontent.com/omegat-org/omegat/releases/">
-        <mapping local="source/6.0/Bundle.properties" repository="6.0/src/org/omegat/Bundle.properties"/>
-        <mapping local="source/5.8/Bundle.properties" repository="5.8/src/org/omegat/Bundle.properties"/>
+      <repository type="http" url="https://dev.azure.com/omegat-org/OmegaT/_apis/git/repositories/omegat/items?api-version=7.1&amp;versionDescriptor.version=releases/6.0&amp;path=">
+        <mapping local="source/6.0/Bundle.properties" repository="src/org/omegat/Bundle.properties"/>
+      </repository>
+      <repository type="http" url="https://dev.azure.com/omegat-org/OmegaT/_apis/git/repositories/omegat/items?api-version=7.1&amp;versionDescriptor.versionType=tag&amp;versionDescriptor.version=v5.8.0&amp;path=">
+        <mapping local="source/5.8/Bundle.properties" repository="src/org/omegat/Bundle.properties"/>
       </repository>
       <repository type="git" url="https://github.com/omegat-l10n/omegat-website.git">
         <mapping local="source/website/" repository="_i18n/en/">
